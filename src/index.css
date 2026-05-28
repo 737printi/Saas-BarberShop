@@ -1,0 +1,274 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,500;0,600;0,700;1,500&display=swap");
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-brand: "Plus Jakarta Sans", var(--font-sans);
+  --font-mono: ui-monospace, "SF Mono", Menlo, monospace;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 6px);
+  --radius-2xl: calc(var(--radius) + 12px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-brand: var(--brand);
+  --color-brand-foreground: var(--brand-foreground);
+  --color-brand-muted: var(--brand-muted);
+  --color-mint: var(--mint);
+  --color-silver: var(--silver);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --shadow-soft: var(--shadow-soft-val);
+  --shadow-elevated: var(--shadow-elevated-val);
+}
+
+/* BarberLink — gelo, grafite, azul elétrico, mint suave */
+:root {
+  --radius: 0.875rem;
+  --background: oklch(0.992 0.004 250);
+  --foreground: oklch(0.14 0.012 265);
+  --card: oklch(1 0.003 250);
+  --card-foreground: oklch(0.14 0.012 265);
+  --popover: oklch(1 0.003 250);
+  --popover-foreground: oklch(0.14 0.012 265);
+  --primary: oklch(0.52 0.22 264);
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.96 0.008 250);
+  --secondary-foreground: oklch(0.25 0.012 265);
+  --muted: oklch(0.955 0.006 250);
+  --muted-foreground: oklch(0.48 0.015 265);
+  --accent: oklch(0.94 0.02 264);
+  --accent-foreground: oklch(0.14 0.012 265);
+  --destructive: oklch(0.55 0.22 25);
+  --border: oklch(0.92 0.008 250 / 0.65);
+  --input: oklch(0.94 0.006 250);
+  --ring: oklch(0.52 0.22 264);
+  --brand: oklch(0.52 0.22 264);
+  --brand-foreground: oklch(0.99 0 0);
+  --brand-muted: oklch(0.94 0.04 264);
+  --mint: oklch(0.72 0.14 165);
+  --silver: oklch(0.78 0.01 250);
+  --chart-1: oklch(0.52 0.22 264);
+  --chart-2: oklch(0.72 0.14 165);
+  --chart-3: oklch(0.45 0.02 265);
+  --chart-4: oklch(0.65 0.02 265);
+  --chart-5: oklch(0.78 0.01 250);
+  --sidebar: oklch(0.988 0.004 250);
+  --sidebar-foreground: oklch(0.14 0.012 265);
+  --sidebar-border: oklch(0.92 0.008 250 / 0.5);
+  --glow: oklch(0.52 0.22 264 / 0.12);
+  --glow-mint: oklch(0.72 0.14 165 / 0.1);
+  --mesh-a: oklch(0.97 0.03 264 / 0.4);
+  --mesh-b: oklch(0.97 0.02 165 / 0.25);
+  --shadow-soft-val: 0 1px 2px oklch(0.14 0.02 265 / 0.04), 0 4px 16px oklch(0.14 0.02 265 / 0.06);
+  --shadow-elevated-val: 0 2px 8px oklch(0.14 0.02 265 / 0.05), 0 16px 48px oklch(0.14 0.02 265 / 0.08);
+}
+
+.dark {
+  --background: oklch(0.1 0.012 265);
+  --foreground: oklch(0.97 0.004 250);
+  --card: oklch(0.13 0.014 265);
+  --card-foreground: oklch(0.97 0.004 250);
+  --popover: oklch(0.13 0.014 265);
+  --popover-foreground: oklch(0.97 0.004 250);
+  --primary: oklch(0.62 0.2 264);
+  --primary-foreground: oklch(0.1 0.012 265);
+  --secondary: oklch(0.16 0.014 265);
+  --secondary-foreground: oklch(0.92 0.004 250);
+  --muted: oklch(0.16 0.014 265);
+  --muted-foreground: oklch(0.58 0.015 265);
+  --accent: oklch(0.18 0.02 264);
+  --accent-foreground: oklch(0.97 0.004 250);
+  --destructive: oklch(0.62 0.2 25);
+  --border: oklch(0.22 0.014 265 / 0.6);
+  --input: oklch(0.16 0.014 265);
+  --ring: oklch(0.62 0.2 264);
+  --brand: oklch(0.62 0.2 264);
+  --brand-foreground: oklch(0.1 0.012 265);
+  --brand-muted: oklch(0.2 0.04 264);
+  --mint: oklch(0.78 0.12 165);
+  --silver: oklch(0.55 0.01 250);
+  --chart-1: oklch(0.62 0.2 264);
+  --chart-2: oklch(0.78 0.12 165);
+  --chart-3: oklch(0.7 0.02 265);
+  --chart-4: oklch(0.5 0.02 265);
+  --chart-5: oklch(0.35 0.02 265);
+  --sidebar: oklch(0.09 0.012 265);
+  --sidebar-foreground: oklch(0.97 0.004 250);
+  --sidebar-border: oklch(0.2 0.014 265 / 0.5);
+  --glow: oklch(0.62 0.2 264 / 0.18);
+  --glow-mint: oklch(0.78 0.12 165 / 0.12);
+  --mesh-a: oklch(0.62 0.2 264 / 0.08);
+  --mesh-b: oklch(0.78 0.12 165 / 0.05);
+  --shadow-soft-val: 0 1px 2px oklch(0 0 0 / 0.2), 0 4px 20px oklch(0 0 0 / 0.25);
+  --shadow-elevated-val: 0 4px 24px oklch(0 0 0 / 0.35), 0 0 0 1px oklch(1 0 0 / 0.04);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/40;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased font-sans text-[15px] leading-relaxed;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  ::selection {
+    background: var(--brand-muted);
+    color: var(--foreground);
+  }
+}
+
+@layer utilities {
+  .font-brand {
+    font-family: var(--font-brand);
+  }
+
+  .animate-in {
+    animation: bl-fade-up 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .animate-in-delay-1 {
+    animation: bl-fade-up 0.5s cubic-bezier(0.22, 1, 0.36, 1) 0.06s both;
+  }
+
+  .app-canvas {
+    background-color: var(--background);
+    background-image:
+      radial-gradient(ellipse 90% 60% at 0% -10%, var(--mesh-a), transparent 55%),
+      radial-gradient(ellipse 70% 50% at 100% 0%, var(--mesh-b), transparent 50%);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft-val);
+  }
+
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated-val);
+  }
+
+  .surface {
+    @apply rounded-2xl bg-card shadow-soft;
+  }
+
+  .surface-flat {
+    @apply rounded-2xl bg-muted/40;
+  }
+
+  .divider {
+    @apply h-px w-full bg-border;
+  }
+
+  .nav-active {
+    @apply text-foreground font-medium;
+    background: linear-gradient(90deg, var(--brand-muted) 0%, transparent 100%);
+    box-shadow: inset 3px 0 0 0 var(--brand);
+  }
+
+  .text-gradient-brand {
+    background: linear-gradient(135deg, var(--brand) 0%, var(--mint) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .glow-brand {
+    box-shadow: 0 0 40px var(--glow);
+  }
+}
+
+@keyframes bl-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bl-pulse-soft {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* Calendário — estilo premium, sem caixas pesadas */
+.rbc-calendar {
+  @apply bg-transparent overflow-hidden font-sans;
+  box-shadow: none;
+  border: none;
+}
+
+.rbc-toolbar {
+  @apply gap-3 p-0 pb-5 flex-wrap;
+}
+
+.rbc-toolbar button {
+  @apply rounded-xl bg-muted/60 px-4 py-2 text-sm font-medium text-foreground border-0 shadow-none transition-all duration-200 hover:bg-muted;
+}
+
+.rbc-toolbar button.rbc-active {
+  @apply bg-brand text-brand-foreground shadow-soft;
+}
+
+.rbc-header {
+  @apply py-3 text-[11px] font-medium uppercase tracking-[0.12em] text-muted-foreground border-0 bg-transparent;
+}
+
+.rbc-month-view,
+.rbc-time-view {
+  @apply rounded-2xl bg-card shadow-soft overflow-hidden border-0;
+}
+
+.rbc-today {
+  background: var(--brand-muted) !important;
+}
+
+.rbc-off-range-bg {
+  @apply opacity-40;
+}
+
+.rbc-event {
+  @apply rounded-lg border-0 text-xs font-medium shadow-soft;
+}
+
+.rbc-time-slot,
+.rbc-day-bg + .rbc-day-bg {
+  border-color: var(--border) !important;
+}

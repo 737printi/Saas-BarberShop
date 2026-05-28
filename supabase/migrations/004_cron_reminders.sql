@@ -1,0 +1,16 @@
+-- Opcional: agendar lembretes a cada 15 min via pg_cron + pg_net
+-- Requer extensões habilitadas no Supabase Dashboard
+-- CREATE EXTENSION IF NOT EXISTS pg_cron;
+-- CREATE EXTENSION IF NOT EXISTS pg_net;
+
+-- Exemplo (substitua URL e service role):
+-- SELECT cron.schedule(
+--   'process-reminders',
+--   '*/15 * * * *',
+--   $$
+--   SELECT net.http_post(
+--     url := 'https://SEU_PROJETO.supabase.co/functions/v1/process-reminders',
+--     headers := '{"Authorization": "Bearer SEU_SERVICE_ROLE"}'::jsonb
+--   );
+--   $$
+-- );
