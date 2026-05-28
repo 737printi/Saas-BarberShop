@@ -127,7 +127,7 @@ export function BarbersPage() {
       toast.success('Barbeiro removido')
       queryClient.invalidateQueries({ queryKey: ['admin-barbers'] })
     },
-    onError: (e: Error) => toast.error('Não foi possível remover. Verifique agendamentos vinculados.'),
+    onError: () => toast.error('Não foi possível remover. Verifique agendamentos vinculados.'),
   })
 
   const openCreate = () => {
